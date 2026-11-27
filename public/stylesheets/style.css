@@ -1,0 +1,48 @@
+/* Styles the background and text */
+body {
+    background: #f5f3ff;
+    font-family: Arial, sans-serif;
+    color: #17172e;
+    margin: 0;
+    padding: 0;
+}
+
+/* Styles the navigation bar */
+#navbar {
+    background: #17172e;
+    color: white;
+    padding: 20px;
+}
+
+/* Styles the navigation links */
+#navbar a {
+    color: white;
+    padding: 10px;
+}
+
+/* Styles the main content */
+#content {
+    padding: 60px;
+    text-align: center;
+}
+
+/* Changes the heading colour */
+h1 {
+    color: #7c3aed;
+    font-size: 40px;
+    text-align: center;
+}
+
+/* Styles the description */
+p {
+    font-size: 18px;
+    text-align: center;
+    padding: 10px;
+}
+
+/* Styles the footer */
+#footer {
+    background: #17172e;
+    color: white;
+    padding: 10px;
+}
