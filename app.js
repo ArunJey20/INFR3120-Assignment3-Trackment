@@ -1,3 +1,7 @@
+// Connects Trackment to MongoDB
+const configureMongoose = require('./config/mongoose');
+const db = configureMongoose();
+
 // Imports Express
 var express = require('express');
 
