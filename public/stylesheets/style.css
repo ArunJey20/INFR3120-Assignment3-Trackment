@@ -1,48 +1,142 @@
 /* Styles the background and text */
 body {
-    background: #f5f3ff;
-    font-family: Arial, sans-serif;
-    color: #17172e;
     margin: 0;
     padding: 0;
+    background-color: #0f172a;
+    color: #e2e8f0;
+    font-family: Verdana, Arial, sans-serif;
 }
 
 /* Styles the navigation bar */
 #navbar {
-    background: #17172e;
+    background: linear-gradient(to right, #172554, #1e3a8a);
+    padding: 20px 40px;
     color: white;
-    padding: 20px;
 }
 
 /* Styles the navigation links */
 #navbar a {
-    color: white;
-    padding: 10px;
+    color: #e2e8f0;
+    text-decoration: none;
+    margin: 15px;
+}
+
+#navbar a:hover {
+    color: #93c5fd;
 }
 
 /* Styles the main content */
 #content {
-    padding: 60px;
+    padding: 35px 40px;
     text-align: center;
 }
 
-/* Changes the heading colour */
+/* Styles the main heading */
 h1 {
-    color: #7c3aed;
-    font-size: 40px;
-    text-align: center;
+    color: #93c5fd;
+    font-size: 36px;
+    margin-bottom: 25px;
+}
+
+/* Styles the second headings */
+h2 {
+    color: #cbd5e1;
+    font-size: 23px;
+    margin: 25px;
 }
 
 /* Styles the description */
 p {
-    font-size: 18px;
-    text-align: center;
+    font-size: 17px;
+    line-height: 1.6;
+}
+
+/* Styles the assignment form */
+form {
+    background-color: #1e293b;
+    padding: 25px;
+    margin: 25px auto;
+    border-radius: 12px;
+}
+
+/* Styles the input fields */
+input, select {
+    background-color: #e2e8f0;
+    color: #1e293b;
     padding: 10px;
+    margin: 8px;
+    border: 1px solid #64748b;
+    border-radius: 6px;
+}
+
+/* Styles the assignments table */
+table {
+    width: 90%;
+    margin: 25px auto;
+    background-color: #1e293b;
+    border-collapse: collapse;
+    border: 1px solid #334155;
+}
+
+/* Styles the table headings */
+th {
+    background-color: #253b60;
+    color: #e2e8f0;
+    padding: 16px;
+    border: 1px solid #334155;
+}
+
+/* Styles the assignment details */
+td {
+    padding: 18px;
+    border: 1px solid #334155;
+}
+
+/* Changes the row colour when hovered */
+tr:hover {
+    background-color: #273449;
+}
+
+/* Styles the buttons */
+button {
+    background-color: #2563eb;
+    color: white;
+    padding: 10px 16px;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+}
+
+button:hover {
+    background-color: #3b82f6;
+}
+
+/* Styles the delete button */
+.deleteButton {
+    background-color: #9f3a48;
+}
+
+.deleteButton:hover {
+    background-color: #be4655;
 }
 
 /* Styles the footer */
 #footer {
-    background: #17172e;
-    color: white;
-    padding: 10px;
+    background: linear-gradient(to right, #172554, #1e3a8a);
+    text-align: center;
+    padding: 15px;
+    color: #cbd5e1;
 }
+
+/* Keeps the footer at the bottom of the page */
+body {
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+}
+
+/* Allows the main content to fill the page */
+#content {
+    flex: 1;
+}
+
