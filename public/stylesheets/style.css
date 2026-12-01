@@ -140,3 +140,15 @@ body {
     flex: 1;
 }
 
+/* Positions the login links on the right */
+#navbar .nav-links {
+    display: flex;
+    align-items: center;
+    width: 100%;
+}
+
+#navbar .login-links {
+    margin-left: auto;
+    display: flex;
+    align-items: center;
+}

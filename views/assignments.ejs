@@ -11,9 +11,11 @@
     <!-- Includes the shared header -->
     <%- include('partials/header') %>
 
-    <!-- Displays the assignment form -->
     <div id="content">
         <h1>My Assignments</h1>
+
+        <!-- Only logged-in users can add assignments -->
+        <% if (user) { %>
 
         <h2>Add Assignment</h2>
 
@@ -36,6 +38,10 @@
             <button type="submit">Add Assignment</button>
         </form>
 
+        <% } else { %>
+            <p>Please log in to add, edit or delete assignments.</p>
+        <% } %>
+
         <!-- Displays all saved assignments -->
         <h2>Saved Assignments</h2>
 
@@ -45,7 +51,10 @@
                 <th>Course</th>
                 <th>Due Date</th>
                 <th>Status</th>
-                <th>Actions</th>
+
+                <% if (user) { %>
+                    <th>Actions</th>
+                <% } %>
             </tr>
 
             <% assignments.forEach(function(assignment) { %>
@@ -54,10 +63,13 @@
                     <td><%= assignment.course %></td>
                     <td><%= assignment.dueDate %></td>
                     <td><%= assignment.status %></td>
+
+                    <% if (user) { %>
                     <td>
                         <button type="button" class="editButton" value="<%= assignment._id %>">Edit</button>
                         <button type="button" class="deleteButton" value="<%= assignment._id %>">Delete</button>
                     </td>
+                    <% } %>
                 </tr>
             <% }); %>
         </table>
